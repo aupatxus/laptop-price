@@ -51,8 +51,8 @@ https://www.kaggle.com/datasets/ironwolf437/laptop-price-dataset/data
 Este conjunto de datos contiene diversas especificaciones de ordenadores portátiles, así como el precio de cada dispositivo en euros; El objetivo es desarrollar 5 modelos de aprendizaje automático (machine learning) capaces de predecir los precios de dichos equipos.
 El conjunto de datos incluye especificaciones de los portátiles, tales como el fabricante, modelo del producto, el tamaño y resolución de la pantalla, el fabricante y tipo de procesador, la memoria RAM, el almacenamiento (diferentes tipos de discos duros), el fabricante y tipo de la tarjeta gráfica, el sistema operativo, el peso del dispositivo y su precio.
 
-> RangeIndex: 1275 entries, 0 to 1274
-> Data columns (total 15 columns)
+> RangeIndex: 1275 entries, 0 to 1274  
+> Data columns (total 15 columns)  
 * Index
 * 'Product' 
 * 'TypeName' 
