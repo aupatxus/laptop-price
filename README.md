@@ -13,7 +13,7 @@
 ├── notebooks/
 │   ├── 01_Fuentes.ipynb      # Adquisición de datos
 │   ├── 02_LimpiezaEDA.ipynb  # Limpieza, transformaciones e ingeniería de variables (Feature Engineering)
-│   └── 03_Entrenamiento_Evaluacion.ipynb     # Entrenamiento de modelos y evaluación
+│   └── 03_Entrenamiento_Evaluacion.ipynb     
 │   └── ...
 │
 ├── src/                      # Scripts de Python
