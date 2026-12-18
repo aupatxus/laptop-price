@@ -224,9 +224,9 @@ dtypes: bool(80), float64(5), int64(5), str(1)
     * Mini-Batch K-Means
     * DBSCAN
 
-     * Inercia (kmeans.inertia_) 
-     * Método del Codo (Elbow Method) 
-     * Puntuación de Silueta (silhouette_score)
+     - Inercia (kmeans.inertia_) 
+     - Método del Codo (Elbow Method) 
+     - Puntuación de Silueta (silhouette_score)
 
 * Reducción de Dimensionalidad (Feature Reduction)
     * PCA (Principal Component Analysis)
