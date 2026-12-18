@@ -204,11 +204,11 @@ dtypes: bool(80), float64(5), int64(5), str(1)
 * Hiperparámetros: GridSearch (GridSearchCV), Pipelines (SelectKBest()) y RandomizedSearch (RandomizedSearchCV(), n_iter)
 
 ### ⚖️ evaluación de modelos de regresión
-    - MAE (Mean Absolute Error)
-    - MAPE (Mean Absolute Percentage Error)
-    - MSE (Mean Squared Error)
-    - RMSE (Root Mean Squared Error)
-    - R 2 Score: r2_score, .score()
+   - MAE (Mean Absolute Error)
+   - MAPE (Mean Absolute Percentage Error)
+   - MSE (Mean Squared Error)
+   - RMSE (Root Mean Squared Error)
+   - R 2 Score: r2_score, .score()
 
 ## 🤖 modelos No Supervisados
 * Análisis Clúster (Clustering)
