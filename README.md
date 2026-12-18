@@ -201,15 +201,15 @@ dtypes: bool(80), float64(5), int64(5), str(1)
 
 * Decision Tree Regression: DecisionTreeRegressor
 
-Ensembles de Regresión:
-    * VotingRegressor
-    * BaggingRegressor 
-    * Random Forest: RandomForestRegressor
-        - feature_importances_ (Importancia de las características)
-    * AdaBoostRegressor 
-    * GradientBoostingRegressor
-    * XGBoost: XGBRegressor
-    * LightGBM
+Ensembles de Regresión:  
+    * VotingRegressor  
+    * BaggingRegressor  
+    * Random Forest: RandomForestRegressor  
+        - feature_importances_ (Importancia de las características)  
+    * AdaBoostRegressor  
+    * GradientBoostingRegressor  
+    * XGBoost: XGBRegressor  
+    * LightGBM  
 
 * KNN (K-Nearest Neighbors) KNeighborsClassifier, KNN Regressor (KNeighborsRegressor)
 * Support Vector Machines (SVM): Support Vector Regression (SVR) LinearSVR
