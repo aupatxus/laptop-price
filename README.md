@@ -175,3 +175,57 @@ Data columns (total 91 columns):
 dtypes: bool(80), float64(5), int64(5), str(1)
 ```
 
+## 🤖 modelos supervisados de regresión
+
+* Regresión Lineal (simple y multiple): LinearRegression
+    - MAE (Mean Absolute Error)
+    - MAPE (Mean Absolute Percentage Error)
+    - MSE (Mean Squared Error)
+    - RMSE (Root Mean Squared Error)
+    - R 2 Score: r2_score, .score()
+* Regresión polinómica: PolynomialFeatures + LinearRegression
+
+* Regresión regularizada Ridge
+* Regresión regularizada Lasso 
+* Elastic Net
+
+    - Matriz de Confusión: confusion_matrix
+    - Reporte de Clasificación: classification_report
+    - Accuracy (Exactitud): accuracy_score(), score()
+    - Precision (Precisión): precision_score 
+    - Recall (Sensibilidad):  recall_score
+    - Specificity (Especificidad)
+    - F1-Score: f1_score
+    - Curva ROC (Receiver Operating Characteristic) roc_curve
+    - Curva AUC (Area Under the Curve) roc_auc_score
+
+* Decision Tree Regression: DecisionTreeRegressor
+
+Ensembles de Regresión:
+    * VotingRegressor
+    * BaggingRegressor 
+    * Random Forest: RandomForestRegressor
+        - feature_importances_ (Importancia de las características)
+    * AdaBoostRegressor 
+    * GradientBoostingRegressor
+    * XGBoost: XGBRegressor
+    * LightGBM
+
+* KNN (K-Nearest Neighbors) KNeighborsClassifier, KNN Regressor (KNeighborsRegressor)
+* Support Vector Machines (SVM): Support Vector Regression (SVR) LinearSVR
+
+* Hiperparámetros: GridSearch (GridSearchCV), Pipelines (SelectKBest()) y RandomizedSearch (RandomizedSearchCV(), n_iter)
+
+
+## 🤖 modelos No Supervisados
+* Análisis Clúster (Clustering)
+    * K-Means 
+    * Mini-Batch K-Means
+    * DBSCAN
+
+    - Inercia (kmeans.inertia_) 
+    - Método del Codo (Elbow Method) 
+    - Puntuación de Silueta (silhouette_score)
+
+* Reducción de Dimensionalidad (Feature Reduction)
+    * PCA (Principal Component Analysis)
